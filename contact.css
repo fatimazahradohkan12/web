@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdfbfb;
+    margin: 0;
+    padding: 0;
+}
+
+.contact-section {
+    width: 100%;
+    max-width: 500px;
+    margin: 60px auto;
+    background-color: #f4f0f0fb;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(243, 240, 240, 0.861);
+}
+
+h1{
+    font-size: 2.5rem;
+    margin: 15px 0;
+    color: #fdf7f7;
+}  
+
+header {
+      background-color: #330d02;
+      color: rgb(252, 251, 251);
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #6c6b6a;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: rgb(220, 211, 211);
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+.contact-section h1 {
+    text-align: center;
+    color: #0c0c0c;
+}
+
+.contact-section p {
+    text-align: center;
+    color: #050404;
+    margin-bottom: 25px;
+}
+footer {
+    text-align: center;
+    padding: 20px 10%;
+    background-color: #400404;
+    color: #fbfdfd;
+    margin-top: 50px;
+    border-top: 2px solid #fcfcfc;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    color: #141414;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #3c0b02;
+    outline: none;
+}
+
+.contact-form textarea {
+    height: 100px;
+    resize: none;
+}
+
+.contact-form button {
+    width: 100%;
+    background-color: #f3f3ed;
+    color: rgb(127, 123, 123);
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #330404;
+}                  rend ce code adaptable au mobile
+/* RESET GLOBAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdfbfb;
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+header {
+    background-color: #330d02;
+    color: rgb(252, 251, 251);
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin: 15px 0;
+    color: #fdf7f7;
+}
+
+/* NAVBAR */
+nav {
+    background-color: #6c6b6a;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(220, 211, 211);
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    width: 90%;
+    max-width: 500px;
+    margin: 40px auto;
+    background-color: #f4f0f0

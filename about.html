@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À Propos - Beautés Naturelle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+    <h1>"𝓝𝓪𝓳𝓲 𝓫𝓮𝓪𝓾𝓽é"</h1>
+    <p>"𝑣𝑜𝑡𝑟𝑒 𝑏𝑜𝑢𝑡𝑖𝑞𝑢𝑒 𝑑𝑒 𝑝𝑟𝑜𝑑𝑢𝑖𝑡𝑠 𝑐𝑜𝑠𝑚é𝑡𝑖𝑞𝑢𝑒"</p>
+  </header>  <nav>
+    <a href="control.html">Accueil</a>
+    <a href="produit.html">Produits</a>
+    <a href="about.html">À propos</a>
+    <a href="contact.html">Contact</a>
+
+  </nav>  
+    
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <!-- Remplacez par une image de nature ou de vos produits -->
+                    <img src="ppedro.png" alt="Cosmétiques Naturels">
+                </div>
+                <div class="about-text">
+                    <span class="subtitle">Notre Histoire</span>
+                    <h1>Révéler votre éclat, naturellement.</h1>
+                    <p>
+                        Chez <strong>"𝓝𝓪𝓳𝓲 𝓫𝓮𝓪𝓾𝓽é"</strong>, nous croyons que la véritable beauté ne devrait jamais compromettre votre santé ou l'environnement. Fondée en 2025, notre mission est de redéfinir les soins de la peau à travers la pureté de la nature.
+                    </p>
+                    <p>
+                        Chaque produit est formulé avec des ingrédients botaniques rigoureusement sélectionnés, sans produits chimiques agressifs, pour offrir à votre peau l'attention qu'elle mérite.
+                    </p>
+                    
+                    <div class="values">
+                        <div class="value-item">
+                            <strong>🌿 100% Bio</strong>
+                            <p>Ingrédients sourcés de manière éthique.</p>
+                        </div>
+                        <div class="value-item">
+                            <strong>🐰 Cruelty-Free</strong>
+                            <p>Aucun test sur les animaux, jamais.</p>
+                        </div>
+                    </div>
+
+                    <a href="#boutique" class="btn">Découvrir la collection</a>
+                </div>
+            </div>
+        </div>
+    </section>
+  </nav> 
+  <footer>
+    <p>&copy; 2025 Naji beaute </p>
+</footer>
+ 
+
+</body>
+<style>
+    /* Configuration Générale */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fcfaf8;
+    color: #630404;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+
+/* Section À Propos */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+    
+
+.about-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(92, 6, 6, 0.879);
+}
+
+.about-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.subtitle {
+    color: #451702; /* Vert sauge doux */
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+}
+
+{
+    font-size: 2.5rem;
+    margin: 15px 0;
+    color: #fdf7f7;
+}  
+
+header {
+      background-color: #330d02;
+      color: rgb(252, 251, 251);
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #6c6b6a;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: rgb(220, 211, 211);
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+.contact-section h1 {
+    text-align: center;
+    color: #0c0c0c;
+}
+
+    nav a {
+      color: rgb(220, 211, 211);
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+  header p {
+    margin-bottom: 20px;
+    color: #f8f2f2;
+}
+footer {
+    text-align: center;
+    padding: 20px 10%;
+    background-color: #400404;
+    color: #fbfdfd;
+    margin-top: 50px;
+    border-top: 2px solid #fcfcfc;
+}
+
+
+/* Valeurs */
+.values {
+    display: flex;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.value-item strong {
+    display: block;
+    color: #958d8a;
+    margin-bottom: 5px;
+}
+
+.value-item p {
+    font-size: 0.85rem;
+}
+
+/* Bouton */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #3f1c01;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #f3eceb;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .values {
+        justify-content: center;
+    }
+}
+</style>
+</html>

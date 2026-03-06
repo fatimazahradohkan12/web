@@ -1,0 +1,175 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fcfafa;
+}
+
+.products {
+    padding: 40px;
+    text-align: center;
+}
+
+.products h1 {
+    margin-bottom: 30px;
+    color: #0e0d0d;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+footer {
+    text-align: center;
+    padding: 20px 10%;
+    background-color: #400404;
+    color: #fbfdfd;
+    margin-top: 50px;
+    border-top: 2px solid #fcfcfc;
+}
+
+.product-card {
+    background: rgb(103, 6, 6);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(97, 2, 2, 0.888);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product-card h3 {
+    margin: 10px 0;
+    color: #fefdfd;
+}
+
+.product-card p {
+    font-size: 14px;
+    color: #f6eeee;
+}
+
+.product-card span {
+    display: block;
+    margin: 10px 0;
+    font-weight: bold;
+    color: #e3e3dc;
+}
+
+.product-card button {
+    background-color: #f1e8e8;
+    color: rgb(18, 18, 18);
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+h1{
+    font-size: 2.5rem;
+    margin: 15px 0;
+    color: #fdf7f7;
+}  
+
+header {
+      background-color: #330d02;
+      color: rgb(233, 227, 227);
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #6c6b6a;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: rgb(220, 211, 211);
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+.product-card button:hover {
+    background-color: #570909;
+}      rend ce code adaptable au mobile
+/* ===================== */
+/* RESPONSIVE MOBILE */
+/* ===================== */
+
+@media (max-width: 768px) {
+
+  header {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  nav {
+    padding: 8px;
+  }
+
+  nav a {
+    display: block;
+    margin: 8px 0;
+    font-size: 16px;
+  }
+
+  .products {
+    padding: 20px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr; /* 1 produit par ligne */
+    gap: 15px;
+  }
+
+  .product-card {
+    padding: 12px;
+  }
+
+  .product-card img {
+    height: 160px;
+  }
+
+  .product-card h3 {
+    font-size: 18px;
+  }
+
+  .product-card p {
+    font-size: 13px;
+  }
+
+  .product-card span {
+    font-size: 15px;
+  }
+
+  .product-card button {
+    padding: 12px;
+    font-size: 15px;
+  }
+}
+
+/* Très petits écrans */
+@media (max-width: 480px) {
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .product-card img {
+    height: 140px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentions Légales | Naji Beauté</title>
+    <link rel="stylesheet" href="legal-notice.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>Naji Beauté</h1>
+    <p>Mentions Légales</p>
+</header>
+
+<main class="container">
+
+    <section>
+        <h2>1. Éditeur du site</h2>
+        <p><strong>Nom commercial :</strong> Naji Beauté</p>
+        <p><strong>Activité :</strong> Vente de produits cosmétiques et de maquillage</p>
+        <p><strong>Pays :</strong> Maroc</p>
+        <p><strong>Email :</strong> contact@najibeauty.ma</p>
+        <p><strong>Téléphone :</strong> +212 XX XX XX XX</p>
+    </section>
+
+    <section>
+        <h2>2. Hébergement</h2>
+        <p>Le site est hébergé par un prestataire externe.</p>
+        <p><strong>Hébergeur :</strong> Hostinger</p>
+    </section>
+
+    <section>
+        <h2>3. Propriété intellectuelle</h2>
+        <p>
+            L’ensemble du contenu du site Naji Beauté (textes, images,
+            logos, visuels de produits, design) est protégé par les lois
+            relatives à la propriété intellectuelle.
+        </p>
+    </section>
+
+    <section>
+        <h2>4. Produits cosmétiques</h2>
+        <p>
+            Les produits cosmétiques proposés sur le site Naji Beauté sont
+            destinés à un usage externe uniquement. Les descriptions des
+            produits sont fournies à titre informatif.
+        </p>
+        <p>
+            Naji Beauté ne saurait être tenue responsable d’une mauvaise
+            utilisation des produits ou de réactions allergiques.
+            Il est conseillé de vérifier la composition avant usage.
+        </p>
+    </section>
+
+    <section>
+        <h2>5. Données personnelles</h2>
+        <p>
+            Les données personnelles collectées sont utilisées uniquement
+            pour la gestion des commandes et la relation client.
+        </p>
+        <p>
+            L’utilisateur dispose d’un droit d’accès, de rectification et
+            de suppression de ses données personnelles.
+        </p>
+    </section>
+
+    <section>
+        <h2>6. Cookies</h2>
+        <p>
+            Le site peut utiliser des cookies afin d’améliorer l’expérience
+            utilisateur et mesurer l’audience.
+        </p>
+    </section>
+
+    <section>
+        <h2>7. Responsabilité</h2>
+        <p>
+            Naji Beauté s’efforce de fournir des informations exactes mais
+            ne peut garantir l’absence d’erreurs ou d’interruptions du site.
+        </p>
+    </section>
+
+    <section>
+        <h2>8. Droit applicable</h2>
+        <p>
+            Les présentes mentions légales sont soumises au droit marocain.
+        </p>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2025 Naji Beauté – Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
